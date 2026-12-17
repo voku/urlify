@@ -7,7 +7,7 @@ esperanto-eble-ciu-kvazau-deca-fushorajo-gojigos-homtipon
 french-les-naifs-aegithales-hatifs-pondant-a-noel-ou-il-gele-sont-surs-detre-decus-en-voyant-leurs-droles-doeufs-abimes
 finnish-on-sangen-hauskaa-etta-polkupyora-on-maanteiden-jokapaivainen-ilmio
 german-falsches-uben-von-xylophonmusik-qualt-jeden-grosseren-zwerg
-greek-takhisti-alwpiks-vafis-psimeni-ghi-draskelizei-iper-nothrou-kinos
+greek-tachisti-alopix-vafis-psimeni-gi-draskelizei-yper-nothrou-kynos
 hungarian-arvizturo-tukorfurogep
 icelandic-saevor-gret-adan-thvi-ulpan-var-onyt
 latvian-cetri-psihi-fakiri-velu-vakara-zageja-gulbuvei-durvis-fona-snacot-mezam
@@ -23,4 +23,4 @@ slovak-stary-kon-na-hrbe-knih-zuje-tisko-povadnute-ruze-na-stlpe-sa-datel-uci-kv
 spanish-benjamin-pidio-una-bebida-de-kiwi-y-fresa-noe-sin-verguenza-la-mas-exquisita-champana-del-menu
 swedish-flygande-backasiner-soka-strax-hwila-pa-mjuka-tuvor
 turkish-pijamali-hasta-yagiz-sofore-cabucak-guvendi
-ukrainian-cujes-yix-dociu-ga-kumedna-z-ti-proshhaisia-bez-golfiv
+ukrainian-cujes-ix-dociu-ga-kumedna-z-ti-proshhaisia-bez-golfiv
