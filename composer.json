@@ -29,7 +29,7 @@
   ],
   "require": {
     "php": ">=7.1.0",
-    "voku/portable-utf8": "~6.1",
+    "voku/portable-utf8": "~7.0",
     "voku/stop-words": "~2.0",
     "voku/portable-ascii": "~2.1"
   },
