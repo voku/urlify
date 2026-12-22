@@ -1,7 +1,7 @@
-Unreleased
+v6.1.0 (2026-12-22)
 
 - changed (output): update "Portable ASCII" from v3.0 -> v3.1, some slugs change (see the CHANGELOG of voku/portable-ascii 3.1.0):
-  - a fraction is a word of its own: "1½ Liter" -> "1-12-Liter", was "112-Liter"
+  - a fraction has a separator before it: "1½ Liter" -> "1-12-Liter", was "112-Liter"
   - 110 Cyrillic letters of e.g. Bashkir, Tatar and Tajik have one Latin letter without an apostrophe: "башҡортса" -> "baskortsa", was "bask-ortsa"
   - ancient Greek is read like modern spelling: "αὐτός" -> "aftos", was "autos"
   - "ǝ" is no longer dropped: "Gǝʼǝz" -> "Ge-ez", was "G-z"
