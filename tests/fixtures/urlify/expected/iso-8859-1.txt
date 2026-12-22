@@ -5,7 +5,7 @@ pqrstuvwxyz
 abcdefghijklmno
 pqrstuvwxyz
 cent-pound-currency-yen-ss-c-a
-deg-23-up1o141234
+deg-23-up1o-14-12-34
 aaaaaaaeceeeeiiii
 dnoooooouuuuythss
 aaaaaaaeceeeeiiii

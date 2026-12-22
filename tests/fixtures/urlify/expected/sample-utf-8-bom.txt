@@ -1,6 +1,6 @@
 sanskrit-kachan-shaknomyattum-nopahinasti-mam
 sanskrit-standard-transcription-kacam-saknomyattum-nopahinasti-mam
-classical-greek-ualon-phagein-dunamai-touto-ou-me-vlaptei
+classical-greek-yalon-phagein-dynamai-touto-ou-me-vlaptei
 greek-monotonic-boro-na-fao-spasmena-gyalia-choris-na-patho-tipota
 greek-polytonic-boro-na-fao-spasmena-gyalia-choris-na-patho-tipota
 etruscan-needed
@@ -137,7 +137,7 @@ hebrew3-any-ykvl-lakvl-zkvkyt-vzh-la-mzyq-ly
 yiddish3-ayk-q-n-sn-glaaz-avn-s-tvt-myr-nysht-vi
 judeo-arabic-needed
 ladino-needed
-g-z-needed
+ge-ez-needed
 amharic-needed
 twi-metumi-awe-tumpan-enye-me-hwee
 hausa-latin-ina-iya-taunar-gilashi-kuma-in-gama-lafiya
