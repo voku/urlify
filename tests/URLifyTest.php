@@ -48,6 +48,20 @@ final class URLifyTest extends \PHPUnit\Framework\TestCase
         static::assertSame('FXPOS, Zhong Wen Kong Bai ', URLify::downcode('ΦΞΠΏΣ, 中文空白', 'de', false));
     }
 
+    public function testGermanCurrenciesWithRegion()
+    {
+        foreach (['de', 'DE', 'de_DE', 'de-DE', 'de_AT', 'de_at', 'de-AT', 'de_CH'] as $language) {
+            static::assertSame('5-Euro', URLify::slug('5 €', $language), $language);
+            static::assertSame('2-Euro-50-Cent', URLify::slug('2,50 €', $language), $language);
+            static::assertSame('5-Dollar', URLify::slug('$ 5', $language), $language);
+            static::assertSame(' 3 Pound ', URLify::downcode('£ 3', $language), $language);
+        }
+
+        foreach (['en', 'en_US', 'den'] as $language) {
+            static::assertSame('5-Euros', URLify::slug('5 €', $language), $language);
+        }
+    }
+
     public function testRemoveWordsDisable()
     {
         URLify::remove_words(['foo', 'bar']);

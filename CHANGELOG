@@ -1,3 +1,7 @@
+Unreleased
+
+- fix (output): amounts of money are written in German with a region, too: with "de_DE", "de-AT" or "DE", "5 €" -> "5-Euro", was "5-Euros", and "2,50 €" -> "2-Euro-50-Cent", was "2-Euros-50-Cents" (also "$" and "£"), as with "de"
+
 v6.1.0 (2026-12-22)
 
 - changed (output): update "Portable ASCII" from v3.0 -> v3.1, some slugs change (see the CHANGELOG of voku/portable-ascii 3.1.0):
