@@ -128,7 +128,7 @@ tamil-naannn-knnnnaatti-caappittuveennn-atnnnaal-ennnkku-oru-keettum-vraatu
 telugu-neenu-gaaju-tinglnu-mriyu-alaa-ceesinaa-naaku-eemi-ibbndi-leedu
 sinhalese-mtt-viidu-rupee-kaaemtt-haekiyi-eyin-mtt-kisi-haaniyk-sidu-novee
 urdu3-myn-kanch-kha-skta-hon-aor-mjhy-tklyf-nhyn-hoty
-pashto3-zh-shyshh-khorl-shm-hghh-ma-nh-khoroy
+pashto3-zh-shyshh-khorle-shm-hghh-ma-nh-khoroy
 farsi-persian3-mn-my-toanm-bdoni-ahsas-drd-shyshh-bkhorm
 arabic3-ana-qadr-aala-akl-alzjaj-o-htha-la-yolmny
 aramaic-needed
@@ -154,7 +154,7 @@ burmese-kywntaw-kywnm-myksanuingthny-lkyawng-tikhuikmhu-myhipa-9
 vietnamese-quoc-ngu-toi-co-the-an-thuy-tinh-ma-khong-hai-gi
 vietnamese-nom-4-xie-shi-e-shui-jing-kong-hai-yi
 khmer-khnyumqaacnyumknyckpaan-tooygmaanpnyhaar
-lao-kh-nykineikwaidodnythiimnbmaidedayhkh-nyechb
+lao-kh-nykineikwaidodnythiimnbmaidehdayhkh-nyechb
 thai-chankinkracchkaid-aetmanaimthamaihchanecchb
 mongolian-cyrillic-bi-sil-idei-cadna-nadad-xortoi-bis
 mongolian-classic-5-bi-sili-ideyu-chidana-nadur-qouradai-bisi
