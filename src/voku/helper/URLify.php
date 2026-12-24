@@ -525,7 +525,8 @@ class URLify
             return $string;
         }
 
-        if ($language === 'de') {
+        // also with a region, e.g. "de_AT" or "de-DE"
+        if (\preg_match('/^de(?:[_-]|$)/i', $language) === 1) {
             return (string) \preg_replace(
                 [
                     '/(?:\s|^)(\d+)(?: )*€(?:\s|$)/',
