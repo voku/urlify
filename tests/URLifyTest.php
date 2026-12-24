@@ -132,6 +132,18 @@ final class URLifyTest extends \PHPUnit\Framework\TestCase
         }
     }
 
+    public function testLanguageWithRegion()
+    {
+        foreach (['de', 'de_DE', 'de-DE', 'de_AT', 'de-AT'] as $language) {
+            static::assertSame('Mueller', URLify::filter('Müller', 200, $language), $language);
+            static::assertSame('Mueller', URLify::slug('Müller', $language), $language);
+            static::assertSame('Mueller', URLify::downcode('Müller', $language), $language);
+            static::assertSame('Mueller', URLify::transliterate('Müller', $language), $language);
+        }
+
+        static::assertSame('Muller', URLify::slug('Müller', 'en'));
+    }
+
     public function testFilterFile()
     {
         $testArray = [

@@ -121,7 +121,8 @@ class URLify
      * The latter is useful if languages have different rules for the same character.
      *
      * @param string $string                            <p>The input string.</p>
-     * @param string $language                          <p>Your primary language.</p>
+     * @param string $language                          <p>Your primary language, also with a region,
+     *                                                  e.g. "de_AT". | ASCII::*_LANGUAGE_CODE</p>
      * @param bool   $convertToAsciiOnlyViaLanguageMaps <p>
      *                                                  Set to <strong>true</strong> if you only want to convert the
      *                                                  language-maps.
@@ -135,8 +136,6 @@ class URLify
      * @param bool   $expandString                      <p>Expand strings like 1$ into 1 Dollar.</p>
      *
      * @return string
-     *
-     * @phpstan-param ASCII::*_LANGUAGE_CODE $language
      */
     public static function downcode(
         string $string,
@@ -182,7 +181,8 @@ class URLify
      * @param string $string                            <p>The text you want to convert.</p>
      * @param int    $maxLength                         <p>Max. length of the output string, set to "0" (zero) to
      *                                                  disable it</p>
-     * @param string $language                          <p>The language you want to convert to.</p>
+     * @param string $language                          <p>The language you want to convert to, also with a region,
+     *                                                  e.g. "de_AT". | ASCII::*_LANGUAGE_CODE</p>
      * @param bool   $fileName                          <p>
      *                                                  Keep the "." from the extension e.g.: "imaäe.jpg" =>
      *                                                  "image.jpg"
@@ -205,8 +205,6 @@ class URLify
      * @param bool   $expandString                      <p>Expand strings like 1$ into 1 Dollar.</p>
      *
      * @return string
-     *
-     * @phpstan-param ASCII::*_LANGUAGE_CODE $language
      */
     public static function filter(
         string $string,
@@ -220,7 +218,6 @@ class URLify
         bool $convertUtf8Specials = false,
         bool $expandString = false
     ): string {
-        /* @phpstan-ignore identical.alwaysFalse (ok here) */
         if ($language === '' || $string === '') {
             return '';
         }
@@ -421,13 +418,11 @@ class URLify
      * slug
      *
      * @param string $string
-     * @param string $language
+     * @param string $language   <p>Also with a region, e.g. "de_AT". | ASCII::*_LANGUAGE_CODE</p>
      * @param string $separator
      * @param bool   $strToLower
      *
      * @return string
-     *
-     * @phpstan-param ASCII::*_LANGUAGE_CODE $language
      */
     public static function slug(
         string $string,
@@ -453,11 +448,9 @@ class URLify
      * Alias of `URLify::downcode()`.
      *
      * @param string $string
-     * @param string $language
+     * @param string $language <p>Also with a region, e.g. "de_AT". | ASCII::*_LANGUAGE_CODE</p>
      *
      * @return string
-     *
-     * @phpstan-param ASCII::*_LANGUAGE_CODE $language
      */
     public static function transliterate(string $string, string $language = 'en'): string
     {
