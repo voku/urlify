@@ -3,7 +3,3 @@ parameters:
     paths:
         - %currentWorkingDirectory%/src/
     reportUnmatchedIgnoredErrors: false
-    ignoreErrors:
-        # "voku/portable-ascii" <= 3.1.3 accepts every language, e.g. "de_DE", but only the ASCII::*_LANGUAGE_CODE
-        # constants in its PHPDoc
-        - '~^Parameter \#\d \$language of static method voku\\helper\\ASCII::\w+\(\) expects .+, string given\.$~'
